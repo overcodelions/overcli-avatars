@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "groups": [
+    "people",
+    "cyberpunk",
+    "aliens"
+  ],
+  "portraits": [
+    {
+      "id": "black-glasses",
+      "label": "Black glasses",
+      "group": "people"
+    },
+    {
+      "id": "blue-oxford",
+      "label": "Blue oxford",
+      "group": "people"
+    },
+    {
+      "id": "burnt-orange-sweater",
+      "label": "Burnt orange sweater",
+      "group": "people"
+    },
+    {
+      "id": "coral-blouse",
+      "label": "Coral blouse",
+      "group": "people"
+    },
+    {
+      "id": "denim-jacket",
+      "label": "Denim jacket",
+      "group": "people"
+    },
+    {
+      "id": "forest-green",
+      "label": "Forest green",
+      "group": "people"
+    },
+    {
+      "id": "ginger-beard",
+      "label": "Ginger beard",
+      "group": "people"
+    },
+    {
+      "id": "grey-quarter-zip",
+      "label": "Grey quarter zip",
+      "group": "people"
+    },
+    {
+      "id": "lavender-knit",
+      "label": "Lavender knit",
+      "group": "people"
+    },
+    {
+      "id": "pink-hair",
+      "label": "Pink hair",
+      "group": "people"
+    },
+    {
+      "id": "red-glasses",
+      "label": "Red glasses",
+      "group": "people"
+    },
+    {
+      "id": "rose-headscarf",
+      "label": "Rose headscarf",
+      "group": "people"
+    },
+    {
+      "id": "sage-top",
+      "label": "Sage top",
+      "group": "people"
+    },
+    {
+      "id": "white-moustache",
+      "label": "White moustache",
+      "group": "people"
+    },
+    {
+      "id": "yellow-polo",
+      "label": "Yellow polo",
+      "group": "people"
+    },
+    {
+      "id": "blue-accents",
+      "label": "Blue accents",
+      "group": "cyberpunk"
+    },
+    {
+      "id": "magenta-streak",
+      "label": "Magenta streak",
+      "group": "cyberpunk"
+    },
+    {
+      "id": "silver-violet",
+      "label": "Silver violet",
+      "group": "cyberpunk"
+    },
+    {
+      "id": "lavender-alien",
+      "label": "Lavender alien",
+      "group": "aliens"
+    },
+    {
+      "id": "mint-alien",
+      "label": "Mint alien",
+      "group": "aliens"
+    }
+  ]
+}
