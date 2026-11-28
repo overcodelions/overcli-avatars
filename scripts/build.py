@@ -35,6 +35,7 @@ for group in GROUPS:
         items.append({'id': pid, 'label': pid.replace('-', ' ').capitalize(), 'group': group})
 
 with open(os.path.join(ROOT, 'manifest.json'), 'w') as fh:
-    json.dump({'version': 1, 'groups': GROUPS, 'portraits': items}, fh, indent=2)
+    # `format` is the manifest's own layout, not the release: that's the git tag.
+    json.dump({'format': 1, 'groups': GROUPS, 'portraits': items}, fh, indent=2)
     fh.write('\n')
 print(len(items), 'portraits')
