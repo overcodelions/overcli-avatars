@@ -12,6 +12,11 @@
       "group": "people"
     },
     {
+      "id": "blue-blazer",
+      "label": "Blue blazer",
+      "group": "people"
+    },
+    {
       "id": "blue-oxford",
       "label": "Blue oxford",
       "group": "people"
@@ -24,6 +29,11 @@
     {
       "id": "coral-blouse",
       "label": "Coral blouse",
+      "group": "people"
+    },
+    {
+      "id": "curly-grey-beard",
+      "label": "Curly grey beard",
       "group": "people"
     },
     {
@@ -52,6 +62,11 @@
       "group": "people"
     },
     {
+      "id": "neat-locs",
+      "label": "Neat locs",
+      "group": "people"
+    },
+    {
       "id": "pink-hair",
       "label": "Pink hair",
       "group": "people"
@@ -67,8 +82,43 @@
       "group": "people"
     },
     {
+      "id": "rust-sweater",
+      "label": "Rust sweater",
+      "group": "people"
+    },
+    {
       "id": "sage-top",
       "label": "Sage top",
+      "group": "people"
+    },
+    {
+      "id": "sandy-undercut",
+      "label": "Sandy undercut",
+      "group": "people"
+    },
+    {
+      "id": "side-braid",
+      "label": "Side braid",
+      "group": "people"
+    },
+    {
+      "id": "silver-pixie",
+      "label": "Silver pixie",
+      "group": "people"
+    },
+    {
+      "id": "silver-streak-bob",
+      "label": "Silver streak bob",
+      "group": "people"
+    },
+    {
+      "id": "sleek-bob-glasses",
+      "label": "Sleek bob glasses",
+      "group": "people"
+    },
+    {
+      "id": "white-beard",
+      "label": "White beard",
       "group": "people"
     },
     {
