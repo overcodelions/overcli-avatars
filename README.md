@@ -27,3 +27,7 @@ To add a portrait, drop a square transparent PNG into `originals/<group>/`, run 
 ## Licence
 
 [CC0 1.0](LICENSE): no rights reserved. Use them for anything.
+
+## Slack icons
+
+`dist/slack/` has each portrait as Slack shows it: cropped to the face and on a muted colour of its own, as a solid 256px PNG, since Slack draws a see-through icon on white. They're made by overcli's `npm run portraits:tints` from the 512px portraits, with the same colours the app draws behind them. Regenerate them after adding portraits, then tag.
