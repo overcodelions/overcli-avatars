@@ -1,6 +1,6 @@
 # overcli avatars
 
-Portraits for [overcli](https://github.com/overcodelions/overcli) workers: 20 stylised 3D characters on transparent backgrounds, in three groups (people, cyberpunk, aliens).
+Portraits for [overcli](https://github.com/overcodelions/overcli) workers: 59 stylised 3D characters on transparent backgrounds, in three groups (people, cyberpunk, aliens).
 
 `manifest.json` lists them: `id`, `label`, `group`.
 

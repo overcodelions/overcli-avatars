@@ -7,6 +7,11 @@
   ],
   "portraits": [
     {
+      "id": "auburn-curls",
+      "label": "Auburn curls",
+      "group": "people"
+    },
+    {
       "id": "black-glasses",
       "label": "Black glasses",
       "group": "people"
@@ -22,13 +27,43 @@
       "group": "people"
     },
     {
+      "id": "blue-streak",
+      "label": "Blue streak",
+      "group": "people"
+    },
+    {
+      "id": "burgundy-sweater",
+      "label": "Burgundy sweater",
+      "group": "people"
+    },
+    {
       "id": "burnt-orange-sweater",
       "label": "Burnt orange sweater",
       "group": "people"
     },
     {
+      "id": "chambray-shirt",
+      "label": "Chambray shirt",
+      "group": "people"
+    },
+    {
+      "id": "charcoal-overshirt",
+      "label": "Charcoal overshirt",
+      "group": "people"
+    },
+    {
+      "id": "cobalt-top",
+      "label": "Cobalt top",
+      "group": "people"
+    },
+    {
       "id": "coral-blouse",
       "label": "Coral blouse",
+      "group": "people"
+    },
+    {
+      "id": "coral-cardigan",
+      "label": "Coral cardigan",
       "group": "people"
     },
     {
@@ -42,6 +77,11 @@
       "group": "people"
     },
     {
+      "id": "emerald-blouse",
+      "label": "Emerald blouse",
+      "group": "people"
+    },
+    {
       "id": "forest-green",
       "label": "Forest green",
       "group": "people"
@@ -49,6 +89,16 @@
     {
       "id": "ginger-beard",
       "label": "Ginger beard",
+      "group": "people"
+    },
+    {
+      "id": "ginger-hoodie",
+      "label": "Ginger hoodie",
+      "group": "people"
+    },
+    {
+      "id": "grey-crop",
+      "label": "Grey crop",
       "group": "people"
     },
     {
@@ -62,13 +112,53 @@
       "group": "people"
     },
     {
+      "id": "lilac-sweatshirt",
+      "label": "Lilac sweatshirt",
+      "group": "people"
+    },
+    {
+      "id": "marigold-blouse",
+      "label": "Marigold blouse",
+      "group": "people"
+    },
+    {
+      "id": "maroon-blazer",
+      "label": "Maroon blazer",
+      "group": "people"
+    },
+    {
+      "id": "mustard-shirt",
+      "label": "Mustard shirt",
+      "group": "people"
+    },
+    {
       "id": "neat-locs",
       "label": "Neat locs",
       "group": "people"
     },
     {
+      "id": "olive-shirt-glasses",
+      "label": "Olive shirt glasses",
+      "group": "people"
+    },
+    {
+      "id": "paint-flecked-jacket",
+      "label": "Paint flecked jacket",
+      "group": "people"
+    },
+    {
+      "id": "pine-sweater",
+      "label": "Pine sweater",
+      "group": "people"
+    },
+    {
       "id": "pink-hair",
       "label": "Pink hair",
+      "group": "people"
+    },
+    {
+      "id": "plum-shirt",
+      "label": "Plum shirt",
       "group": "people"
     },
     {
@@ -79,6 +169,11 @@
     {
       "id": "rose-headscarf",
       "label": "Rose headscarf",
+      "group": "people"
+    },
+    {
+      "id": "royal-blue-sweater",
+      "label": "Royal blue sweater",
       "group": "people"
     },
     {
@@ -112,8 +207,28 @@
       "group": "people"
     },
     {
+      "id": "silver-topknot",
+      "label": "Silver topknot",
+      "group": "people"
+    },
+    {
       "id": "sleek-bob-glasses",
       "label": "Sleek bob glasses",
+      "group": "people"
+    },
+    {
+      "id": "teal-crewneck",
+      "label": "Teal crewneck",
+      "group": "people"
+    },
+    {
+      "id": "teal-work-jacket",
+      "label": "Teal work jacket",
+      "group": "people"
+    },
+    {
+      "id": "terracotta-tee",
+      "label": "Terracotta tee",
       "group": "people"
     },
     {
@@ -137,14 +252,34 @@
       "group": "cyberpunk"
     },
     {
+      "id": "clear-frames",
+      "label": "Clear frames",
+      "group": "cyberpunk"
+    },
+    {
       "id": "magenta-streak",
       "label": "Magenta streak",
+      "group": "cyberpunk"
+    },
+    {
+      "id": "pink-streak-jacket",
+      "label": "Pink streak jacket",
       "group": "cyberpunk"
     },
     {
       "id": "silver-violet",
       "label": "Silver violet",
       "group": "cyberpunk"
+    },
+    {
+      "id": "violet-bodysuit",
+      "label": "Violet bodysuit",
+      "group": "cyberpunk"
+    },
+    {
+      "id": "amber-horned-alien",
+      "label": "Amber horned alien",
+      "group": "aliens"
     },
     {
       "id": "lavender-alien",
@@ -154,6 +289,16 @@
     {
       "id": "mint-alien",
       "label": "Mint alien",
+      "group": "aliens"
+    },
+    {
+      "id": "teal-glow-alien",
+      "label": "Teal glow alien",
+      "group": "aliens"
+    },
+    {
+      "id": "violet-antenna-alien",
+      "label": "Violet antenna alien",
       "group": "aliens"
     }
   ]
